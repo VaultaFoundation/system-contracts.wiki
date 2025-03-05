@@ -6,7 +6,7 @@ Checksums from build using CDT v4.1.0 and EOS System Contracts v3.8.0-rc1
 - 3aba4db19e43fc171ebdf615e886077c89ee46411d1b127b2aa8ad4e118a7e95 eosio.system.wasm
 
 Checksum from applied ABI
-- e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855 on-chain ABI  
+- e5b06d27873b2a4d7c7eb4666a3416825e733de8c48592e4a12c007345c80a0a on-chain ABI  
 
 
 #### General Look at MSIG
@@ -32,9 +32,10 @@ Checksum from applied ABI
 #### Calculate Hashes
   - `sha256sum contracts/eosio.system/eosio.system.*` Run from eos-system-contracts `build` directory
   - record hashes 
-- Validate Code 
+#### Validate Code 
   - KYLIN 
      - get the hash from unicove URL or via cleos, and validate 
+![Screenshot 2025-03-05 at 10 06 53 AM](https://github.com/user-attachments/assets/3fd9799a-850e-4f2f-a186-54db719faf30)
 
 ```
 cleos -u https://api.kylin.alohaeos.com multisig review spacerang.gm enfsys.blk | jq '.transaction.actions[0].data.code' | xxd -r -p | sha256sum -
@@ -42,7 +43,13 @@ echo "3aba4db19e43fc171ebdf615e886077c89ee46411d1b127b2aa8ad4e118a7e95 contracts
 ```
 
   - MAINNET `cleos -u https://eos.api.eosnation.io multisig review proposer.enf enfsys.blk | cut -c1-40`
+### Validate ABI
+The ABI on-chain is in bytes and the order of some fields may have changed after the ABI is uploaded. To validate the ABI install the upgraded system contract on a localhost test node. Then run the following command to get the hashes, and compare the hashes.   
 
+```
+cleos -u https://jungle4.cryptolions.io:443 set abi -u -s -d -j doesntmatter contracts/eosio.system/eosio.system.abi 2>/dev/null | jq -r .actions[0].data.abi | xxd -r -p | sha256sum -
+cleos -u [https://jungle4.cryptolions.io:443](https://eos.api.eosnation.io) set abi -u -s -d -j doesntmatter contracts/eosio.system/eosio.system.abi 2>/dev/null | jq -r .actions[0].data.abi | xxd -r -p | sha256sum -
+```
 
 ### JSON Example of MSIG
 ```json
