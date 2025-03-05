@@ -44,7 +44,7 @@ echo "3aba4db19e43fc171ebdf615e886077c89ee46411d1b127b2aa8ad4e118a7e95 contracts
 
   - MAINNET `cleos -u https://eos.api.eosnation.io multisig review proposer.enf enfsys.blk | cut -c1-40`
 ### Validate ABI
-The ABI on-chain is in bytes and the order of some fields may have changed after the ABI is uploaded. To validate the ABI install the upgraded system contract on a localhost test node. Then run the following command to get the hashes, and compare the hashes.  First `cleos` command creates a ABI from the provided file. Second `cleos` command pulls the ABI from the MSIG action data.  
+The ABI on-chain is in bytes and the order of some fields may have changed after the ABI is uploaded. To validate the ABI create the setabi JSON in a dry-run command. Then use the output to get the ABI and calculate the hash. First `cleos` command creates a ABI from the provided file. Second `cleos` command pulls the ABI from the MSIG action data.  
 
 ```
 cleos -u https://jungle4.cryptolions.io:443 set abi -u -s -d -j doesntmatter contracts/eosio.system/eosio.system.abi 2>/dev/null | jq -r .actions[0].data.abi | xxd -r -p | sha256sum -
