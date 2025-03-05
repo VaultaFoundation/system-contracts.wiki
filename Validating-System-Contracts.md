@@ -14,8 +14,8 @@ System Contracts are proposed as **MultiSigs** to be executed with eosio authori
 - Verify with posted hash numbers in upgrade message
 - Verify with `sha256sum` on data from `setcode` action in proposed action 
 4) Optional double check ABI
-- Install contracts on localhost test node. 
-- Pull ABI and verify `sha256sum` matches hash of proposed MSIG
+- Create ABI with dry-run command and create hash from output
+- Pull ABI from proposed MSIG and verify `sha256sum` matches
 
 ## Version Specific Instructions
 - [System Contracts v3.8.0 Proposed Upgrade](enfsys-blk-v3.8.0)
