@@ -1,1 +1,3 @@
-Welcome to the eos-system-contracts wiki!
+# Home
+
+- [Validating System Contracts High Level](validating-system-contracts)
