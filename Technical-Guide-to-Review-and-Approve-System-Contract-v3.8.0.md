@@ -17,10 +17,9 @@ Checksum from applied ABI
 
 
 #### General Look at MSIG
-  - KYLIN 
-    - `cleos -u https://api.kylin.alohaeos.com multisig review spacerang.gm enfsys.blk | cut -c1-40`
-    - https://unicove.com/en/kylin/msig/spacerang.gm/enfsys.blk
-  - MAINNET `cleos -u https://eos.api.eosnation.io multisig review proposer.enf enfsys.blk | cut -c1-40`
+  - MAINNET 
+    - `cleos -u https://eos.api.eosnation.io multisig review proposer.enf enfsys.blk | cut -c1-40`
+    - [unicove HERE](https://unicove.com/en/mainnet/msig/proposer.enf/enfsys.blk)
   - look for three actions `setabi`, `setcode`, and `denyhashadd` see json example below
 #### CDT
   - Must use [CDT tagged as v4.1.0](https://github.com/AntelopeIO/cdt/tree/v4.1.0)
@@ -40,22 +39,23 @@ Checksum from applied ABI
   - `sha256sum contracts/eosio.system/eosio.system.*` Run from eos-system-contracts `build` directory
   - record hashes 
 #### Validate Code 
-  - KYLIN 
+
+Pull the setcode hex from the proposed MSIG and hash it. Then compare the hash from the MSIG with the hash from the file on your local host.
+
+  - MAINNET  
      - get the hash from unicove URL or via cleos, and validate 
 ![Screenshot 2025-03-05 at 10 06 53 AM](https://github.com/user-attachments/assets/3fd9799a-850e-4f2f-a186-54db719faf30)
 
 ```
-cleos -u https://api.kylin.alohaeos.com multisig review spacerang.gm enfsys.blk | jq '.transaction.actions[0].data.code' | xxd -r -p | sha256sum -
+cleos -u https://eos.api.eosnation.io multisig review propser.enf enfsys.blk | jq '.transaction.actions[0].data.code' | xxd -r -p | sha256sum -
 echo "3aba4db19e43fc171ebdf615e886077c89ee46411d1b127b2aa8ad4e118a7e95 contracts/eosio.system/eosio.system.wasm" | sha256sum  --check
 ```
-
-  - MAINNET `cleos -u https://eos.api.eosnation.io multisig review proposer.enf enfsys.blk | cut -c1-40`
 ### Validate ABI
 The ABI on-chain is in bytes and the order of some fields may have changed after the ABI is uploaded. To validate the ABI create the setabi JSON in a dry-run command. Then use the output to get the ABI and calculate the hash. First `cleos` command creates a ABI from the provided file. Second `cleos` command pulls the ABI from the MSIG action data.  
 
 ```
-cleos -u https://jungle4.cryptolions.io:443 set abi -u -s -d -j doesntmatter contracts/eosio.system/eosio.system.abi 2>/dev/null | jq -r .actions[0].data.abi | xxd -r -p | sha256sum -
-cleos -u https://api.kylin.alohaeos.com multisig review spacerang.gm enfsys.blk | jq '.transaction.actions[1].data.abi' | xxd -r -p | sha256sum -
+cleos -u https://eos.api.eosnation.io set abi -u -s -d -j doesntmatter contracts/eosio.system/eosio.system.abi 2>/dev/null | jq -r .actions[0].data.abi | xxd -r -p | sha256sum -
+cleos -u https://eos.api.eosnation.io multisig review spacerang.gm enfsys.blk | jq '.transaction.actions[1].data.abi' | xxd -r -p | sha256sum -
 ```
 
 ### JSON Example of MSIG
