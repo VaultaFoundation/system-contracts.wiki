@@ -57,12 +57,13 @@ cleos -u https://api.kylin.alohaeos.com multisig review spacerang.gm enfsys.blk 
 ```
 
 ### JSON Example of MSIG
+**Note: All hex strings are truncated***
 ```json
 {
   "proposer": "proposer.enf",
   "proposal_name": "enfsys.blk",
-  "transaction_id": "ad7c540b08a8db6091f
-  "packed_transaction": "a1444c689e4dfa1
+  "transaction_id": "ad7c540b08a8db60...
+  "packed_transaction": "a1444c689e4d...
   "earliest_exec_time": null,
   "transaction": {
     "expiration": "2025-06-13T15:32:49",
@@ -84,9 +85,9 @@ cleos -u https://api.kylin.alohaeos.com multisig review spacerang.gm enfsys.blk 
           "account": "eosio",
           "vmtype": 0,
           "vmversion": 0,
-          "code": "0061736d0100000001c60
+          "code": "0061736d0100000001...
         },
-        "hex_data": "0000000000ea3055000
+        "hex_data": "0000000000ea3055...
       },{
         "account": "eosio",
         "name": "setabi",
@@ -97,9 +98,9 @@ cleos -u https://api.kylin.alohaeos.com multisig review spacerang.gm enfsys.blk 
         ],
         "data": {
           "account": "eosio",
-          "abi": "0e656f73696f3a3a616269
+          "abi": "0e656f73696f3a3a616...
         },
-        "hex_data": "0000000000ea3055c2f
+        "hex_data": "0000000000ea3055...
       },{
         "account": "eosio",
         "name": "denyhashadd",
@@ -108,8 +109,8 @@ cleos -u https://api.kylin.alohaeos.com multisig review spacerang.gm enfsys.blk 
             "permission": "active"
           }
         ],
-        "data": "2c7961964f7136dd433e743
-        "hex_data": "2c7961964f7136dd433
+        "data": "2c7961964f7136dd433e...
+        "hex_data": "2c7961964f7136dd...
       }
     ]
   }
