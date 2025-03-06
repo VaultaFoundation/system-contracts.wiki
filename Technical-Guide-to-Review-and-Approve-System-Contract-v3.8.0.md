@@ -1,4 +1,4 @@
-# Validating `enfsys.blk` `v3.8.0` system contracts 
+# Validating `v3.8.0` System Contracts and MultiSig
 
 This document reviews the contents for the multisig submitted by `proposer.enf` named `enfsys.blk`. This multisig combines together several small releases of the system contracts.
 - [Restore Missing Ricardian Clauses v3.6.1](https://github.com/eosnetworkfoundation/eos-system-contracts/releases/tag/v3.6.1)
