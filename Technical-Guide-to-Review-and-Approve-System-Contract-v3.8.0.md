@@ -1,9 +1,11 @@
-# Validating `v3.8.0` System Contracts and MultiSig
+## Validating `v3.8.0` System Contracts and MultiSig
 
 This document reviews the contents for the multisig submitted by `proposer.enf` named `enfsys.blk`. This multisig combines together several small releases of the system contracts.
 - [Restore Missing Ricardian Clauses v3.6.1](https://github.com/eosnetworkfoundation/eos-system-contracts/releases/tag/v3.6.1)
 - [Enable Gifted RAM, RAM can be given and returned but never sold v3.7.0](https://github.com/eosnetworkfoundation/eos-system-contracts/releases/tag/v3.7.0)
 - [New actions to limit system names v3.8.0](https://github.com/eosnetworkfoundation/eos-system-contracts/releases/tag/v3.8.0)
+
+## Validation Steps 
 
 ### CheckSums
 Checksums from build using CDT v4.1.0 and EOS System Contracts v3.8.0-rc1
