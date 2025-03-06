@@ -38,8 +38,11 @@ Checksum from applied ABI
     - `cd eos-system-contracts && git checkout v.3.8.0 && mkdir build && cd build`
     - `cmake -DCMAKE_BUILD_TYPE=Release -DBUILD_TESTS=OFF ..`
     - `make -j 3 # note if this fails try make -j 1`
+## Validate MSIG 
+
 #### Calculate Hashes
-  - `sha256sum contracts/eosio.system/eosio.system.*` Run from eos-system-contracts `build` directory
+Run from eos-system-contracts `build` directory you created when [building System Contracts](#System-Contracts). Your path may vary depending on your you built the contracts. 
+  - `sha256sum contracts/eosio.system/eosio.system.*` 
   - record hashes 
 #### Validate Code 
 
@@ -47,13 +50,13 @@ Pull the setcode hex from the proposed MSIG and hash it. Then compare the hash f
 
   - MAINNET  
      - get the hash from unicove URL or via cleos, and validate 
-![Screenshot 2025-03-05 at 10 06 53 AM](https://github.com/user-attachments/assets/3fd9799a-850e-4f2f-a186-54db719faf30)
+<img src=https://github.com/user-attachments/assets/3fd9799a-850e-4f2f-a186-54db719faf30 width=600/>
 
 ```
 cleos -u https://eos.api.eosnation.io multisig review propser.enf enfsys.blk | jq '.transaction.actions[0].data.code' | xxd -r -p | sha256sum -
 echo "3aba4db19e43fc171ebdf615e886077c89ee46411d1b127b2aa8ad4e118a7e95 contracts/eosio.system/eosio.system.wasm" | sha256sum  --check
 ```
-### Validate ABI
+#### Validate ABI
 The ABI on-chain is in bytes and the order of some fields may have changed after the ABI is uploaded. To validate the ABI create the setabi JSON in a dry-run command. Then use the output to get the ABI and calculate the hash. First `cleos` command creates a ABI from the provided file. Second `cleos` command pulls the ABI from the MSIG action data.  
 
 ```
