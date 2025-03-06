@@ -21,6 +21,9 @@ Checksum from applied ABI
     - `cleos -u https://eos.api.eosnation.io multisig review proposer.enf enfsys.blk | cut -c1-40`
     - [unicove HERE](https://unicove.com/en/mainnet/msig/proposer.enf/enfsys.blk)
   - look for three actions `setabi`, `setcode`, and `denyhashadd` see json example below
+
+## Compiling from Source
+
 #### CDT
   - Must use [CDT tagged as v4.1.0](https://github.com/AntelopeIO/cdt/tree/v4.1.0)
   - Verify version of CDT with `cdt-cpp -version`
