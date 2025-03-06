@@ -65,7 +65,7 @@ cleos -u https://eos.api.eosnation.io multisig review spacerang.gm enfsys.blk | 
 ```
 
 ### JSON Example of MSIG
-**Note: All hex strings are truncated***
+**Note: All hex strings are truncated**
 ```json
 {
   "proposer": "proposer.enf",
