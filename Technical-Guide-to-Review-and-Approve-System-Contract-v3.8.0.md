@@ -41,7 +41,7 @@ Checksum from applied ABI
 ## Validate MSIG 
 
 #### Calculate Hashes
-Run from eos-system-contracts `build` directory you created when [building System Contracts](#System-Contracts). Your path may vary depending on your you built the contracts. 
+Run from eos-system-contracts `build` directory you created when [building System Contracts](#System-Contracts). Your path may be different. 
   - `sha256sum contracts/eosio.system/eosio.system.*` 
   - record hashes 
 #### Validate Code 
