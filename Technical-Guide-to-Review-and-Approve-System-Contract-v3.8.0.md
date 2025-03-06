@@ -7,11 +7,11 @@ This document reviews the contents for the multisig submitted by `proposer.enf` 
 
 ### CheckSums
 Checksums from build using CDT v4.1.0 and EOS System Contracts v3.8.0-rc1
-- 105aabeae706beaba2d31a8e6466bf8345f0cb7583fddb59411e905112ae163f eosio.system.abi
-- 3aba4db19e43fc171ebdf615e886077c89ee46411d1b127b2aa8ad4e118a7e95 eosio.system.wasm
+- 105aabeae706beaba2d31a8e6466bf8345f0cb7583fddb59411e905112ae163f `eosio.system.abi`
+- 3aba4db19e43fc171ebdf615e886077c89ee46411d1b127b2aa8ad4e118a7e95 `eosio.system.wasm`
 
 Checksum from applied ABI
-- e5b06d27873b2a4d7c7eb4666a3416825e733de8c48592e4a12c007345c80a0a on-chain ABI  
+- e5b06d27873b2a4d7c7eb4666a3416825e733de8c48592e4a12c007345c80a0a `on-chain ABI`  
 
 
 #### General Look at MSIG
