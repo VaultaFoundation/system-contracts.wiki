@@ -18,5 +18,5 @@ System Contracts are proposed as **MultiSigs** to be executed with eosio authori
 - Pull ABI from proposed MSIG and verify `sha256sum` matches
 
 ## Version Specific Instructions
-- [System Contracts v3.8.0 Proposed Upgrade](enfsys-blk-v3.8.0)
+- [Technical Guide to Review and Approve System Contract v3.8.0](Technical-Guide-to-Review-and-Approve-System-Contract-v3.8.0)
  
