@@ -31,7 +31,7 @@ Checksum from applied ABI
 #### System Contracts 
   - Build System Contracts [Full Instructions](https://github.com/eosnetworkfoundation/eos-system-contracts.git)
     - `git clone https://github.com/eosnetworkfoundation/eos-system-contracts.git`
-    - `cd eos-system-contracts && git checkout v.3.8.0-rc1 && mkdir build && cd build`
+    - `cd eos-system-contracts && git checkout v.3.8.0 && mkdir build && cd build`
     - `cmake -DCMAKE_BUILD_TYPE=Release -DBUILD_TESTS=OFF ..`
     - `make -j 3 # note if this fails try make -j 1`
 #### Calculate Hashes
