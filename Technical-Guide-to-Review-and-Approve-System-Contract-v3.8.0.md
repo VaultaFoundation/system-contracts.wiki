@@ -19,7 +19,7 @@ Checksum from applied ABI
 #### General Look at MSIG
   - MAINNET 
     - `cleos -u https://eos.api.eosnation.io multisig review proposer.enf enfsys.blk | cut -c1-40`
-    - [unicove HERE](https://unicove.com/en/mainnet/msig/proposer.enf/enfsys.blk)
+    - [unicove proposer.enf enfsys.blk](https://unicove.com/en/eos/msig/proposer.enf/enfsys.blk)
   - look for three actions `setabi`, `setcode`, and `denyhashadd` see [json example below](#json-example-of-msig)
 
 ## Compiling from Source
