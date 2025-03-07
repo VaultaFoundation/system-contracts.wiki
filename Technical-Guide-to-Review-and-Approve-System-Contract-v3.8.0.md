@@ -61,7 +61,7 @@ The ABI on-chain is in bytes and the order of some fields may have changed after
 
 ```
 cleos -u https://eos.api.eosnation.io set abi -u -s -d -j doesntmatter contracts/eosio.system/eosio.system.abi 2>/dev/null | jq -r .actions[0].data.abi | xxd -r -p | sha256sum -
-cleos -u https://eos.api.eosnation.io multisig review spacerang.gm enfsys.blk | jq '.transaction.actions[1].data.abi' | xxd -r -p | sha256sum -
+cleos -u https://eos.api.eosnation.io multisig review proposer.enf enfsys.blk | jq '.transaction.actions[1].data.abi' | xxd -r -p | sha256sum -
 ```
 
 ### JSON Example of MSIG
