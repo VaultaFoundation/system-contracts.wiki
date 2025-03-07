@@ -68,60 +68,52 @@ cleos -u https://eos.api.eosnation.io multisig review proposer.enf enfsys.blk | 
 **Note: All hex strings are truncated**
 ```json
 {
-  "proposer": "proposer.enf",
-  "proposal_name": "enfsys.blk",
-  "transaction_id": "ad7c540b08a8db60...
-  "packed_transaction": "a1444c689e4d...
-  "earliest_exec_time": null,
-  "transaction": {
-    "expiration": "2025-06-13T15:32:49",
-    "ref_block_num": 19870,
-    "ref_block_prefix": 1169825274,
-    "max_net_usage_words": 0,
-    "max_cpu_usage_ms": 0,
-    "delay_sec": 0,
-    "context_free_actions": [],
-    "actions": [{
-        "account": "eosio",
-        "name": "setcode",
-        "authorization": [{
-            "actor": "eosio",
-            "permission": "active"
-          }
-        ],
-        "data": {
-          "account": "eosio",
-          "vmtype": 0,
-          "vmversion": 0,
-          "code": "0061736d0100000001...
-        },
-        "hex_data": "0000000000ea3055...
-      },{
-        "account": "eosio",
-        "name": "setabi",
-        "authorization": [{
-            "actor": "eosio",
-            "permission": "active"
-          }
-        ],
-        "data": {
-          "account": "eosio",
-          "abi": "0e656f73696f3a3a616...
-        },
-        "hex_data": "0000000000ea3055...
-      },{
-        "account": "eosio",
-        "name": "denyhashadd",
-        "authorization": [{
-            "actor": "eosio",
-            "permission": "active"
-          }
-        ],
-        "data": "2c7961964f7136dd433e...
-        "hex_data": "2c7961964f7136dd...
-      }
-    ]
-  }
+  "expiration": "2025-06-15T13:50:18",
+  "ref_block_num": 53973,
+  "ref_block_prefix": 3444117232,
+  "max_net_usage_words": 0,
+  "max_cpu_usage_ms": 0,
+  "delay_sec": 0,
+  "context_free_actions": [],
+  "transaction_extensions": [],
+  "signatures": [],
+  "context_free_data": []
+,
+  "actions": [
+{
+  "account": "eosio",
+  "name": "setcode",
+  "authorization": [
+    {
+      "actor": "eosio",
+      "permission": "active"
+    }
+  ],
+  "data": "0000000000ea30550000aaf417...
+}
+,{
+  "account": "eosio",
+  "name": "setabi",
+  "authorization": [
+    {
+      "actor": "eosio",
+      "permission": "active"
+    }
+  ],
+  "data": "0000000000ea3055c2fc040e65...
+}
+,{
+  "account": "eosio",
+  "name": "denyhashadd",
+  "authorization": [
+    {
+      "actor": "eosio",
+      "permission": "active"
+    }
+  ],
+  "data": "8eecb104b43b88aef8eccd1873...
+}
+  ]
 }
 ```
 
