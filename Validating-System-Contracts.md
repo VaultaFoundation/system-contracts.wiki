@@ -6,7 +6,7 @@ System Contracts are proposed as **MultiSigs** to be executed with eosio authori
 - Checkout with the appropriate tag
 - Follow instructions under [antelopeio/cdt](https://github.com/antelopeio/cdt)
 2) Get the source code for the system contracts. 
-- Look on github under [eosnetworkfoundation/eos-system-contracts](https://github.com/eosnetworkfoundation/eos-system-contracts)
+- Look on github under [VaultaFoundation/system-contracts](https://github.com/VaultaFoundation/system-contracts)
 - Checkout with the appropriate tag 
 - Follow the README instructures to build 
 3) Run `sha256sum`
